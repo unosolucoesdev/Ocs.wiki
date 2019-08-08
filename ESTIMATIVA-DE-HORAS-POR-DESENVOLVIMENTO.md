@@ -1,4 +1,4 @@
-### ESTIMATIVA DE HORAS POR DESENVOLVIMENTO
+
 
 * Nova tela*
 * 06:00           Cadastro rápido - Até 5 campos 	
